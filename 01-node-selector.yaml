@@ -9,9 +9,9 @@ spec:
   containers:
   - name: nginx
     image: nginx:latest
-  nodeSelector:
-    project: roboshop
     ports:
     - containerPort: 80
+  nodeSelector:
+    project: roboshop  
 
 

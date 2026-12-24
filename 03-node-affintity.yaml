@@ -13,14 +13,14 @@ spec:
             values:
             - us-east-1a
       preferredDuringSchedulingIgnoredDuringExecution:
-            - weight: 500
+            - weight: 100
               preference:
                 matchExpressions:
                 - key: topology.kubernetes.io/zone
                   operator: In
                   values:
                   - us-east-1c
-            - weight: 100
+            - weight: 50
               preference:
                 matchExpressions:
                 - key: topology.kubernetes.io/zone

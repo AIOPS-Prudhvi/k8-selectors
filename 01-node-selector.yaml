@@ -15,3 +15,4 @@ spec:
     project: roboshop  
 
 
+# kubectl taint nodes ip-192-168-18-122.ec2.internal hardware=gpu:NoExecute
